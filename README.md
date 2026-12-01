@@ -212,6 +212,11 @@ The test demonstrated that the named volume successfully preserved the database 
 
 ![Flask application after container recreation](screenshots/10-browser-after-recreation.png)
 
+### 5. Project structure and running containers
+
+![Day 5 project folder and files](screenshots/11-project-folder-and-files.png)
+
+![Both Flask and MySQL containers running](screenshots/12-both-containers-running.png)
 ## Useful Docker Commands
 
 | Command | Purpose |
